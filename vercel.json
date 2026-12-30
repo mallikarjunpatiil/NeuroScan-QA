@@ -1,8 +1,0 @@
-{
-  "version": 2,
-  "framework": null,
-  "installCommand": "",
-  "buildCommand": "",
-  "outputDirectory": "public",
-  "cleanUrls": true
-}
