@@ -1,0 +1,4 @@
+# Optional dev/test dependencies for running tests/test_pipeline.py locally
+-r requirements.txt
+onnx>=1.17.0
+pytest>=8.3.4
